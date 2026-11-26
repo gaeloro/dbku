@@ -1,5 +1,5 @@
-<!-- Draf README repo untuk proyek L145 (dbku) — PERSIAPAN L151.
-     Sumber: exercises/L145 (dbku/dbku.py, test_dbku.py). -->
+
+     
 
 # dbku — Database Key-Value Persisten Mungil
 
@@ -47,9 +47,9 @@ DEL halo           -> 1
 
 ## Demo / kode
 
-- Demo: jalankan `test_dbku.py` dan saksikan uji bunuh-paksa
-  (`kill -9`) serta pemulihannya.
-- Kode: <tautan repo GitHub — placeholder, isi setelah repo dibuat>
+- Demo: berjalan lokal — jalankan server lalu hubungkan klien (lihat Cara menjalankan)
+  
+- Kode: https://github.com/gaeloro/dbku
 
 ## Catatan pengerjaan
 
